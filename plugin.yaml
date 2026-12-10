@@ -1,5 +1,6 @@
 name: word-peek
-version: "0.1.1"
+version: "0.1.2"
+requires_hermes: ">=1.0.0"
 description: Explore HTML passages, ask Hermes, and save verified notes and document edits through folder-scoped Desktop file access.
 author: lEWFkRAD
 homepage: https://github.com/lEWFkRAD/word-peek

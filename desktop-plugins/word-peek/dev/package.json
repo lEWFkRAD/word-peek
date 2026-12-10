@@ -1,13 +1,13 @@
 {
   "name": "word-peek-development",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "scripts": {
     "build": "node build.cjs",
     "release": "node build.cjs --release",
     "check:release": "node build.cjs --check",
-    "test:unit": "node --test agent-answer.test.mjs html-agent.test.mjs sdk-files.test.mjs html-files.test.mjs",
+    "test:unit": "node --test agent-answer.test.mjs html-agent.test.mjs sdk-files.test.mjs html-files.test.mjs theme-parity.test.mjs",
     "test:browser": "node html-edit.test.cjs && node reader.test.cjs && node integration.test.cjs && node regression.test.cjs",
     "test:loader": "node loader.test.cjs",
     "test": "npm run build && npm run test:unit && npm run test:browser && npm run test:loader"

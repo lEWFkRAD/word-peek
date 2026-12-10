@@ -14,6 +14,8 @@ const { launchBrowser } = require('./runtime.cjs')
     plugins: [{ name: 'app-services', setup(b) {
       b.onResolve({ filter: /.*/ }, args => args.kind === 'entry-point' ? undefined : { path: args.path, namespace: 'mock' })
       b.onLoad({ filter: /.*/, namespace: 'mock' }, () => ({ contents: `
+        export const INSTALL_ORIGIN = '.hermes-install-origin';
+        export const PACKAGE_MARKER = '.hermes-package.json';
         export const atom=(value)=>({get:()=>value,set:next=>{value=next}});
         export const isReadFileErrorResult=result=>!result||typeof result.error==='string';
         export const forgetPluginPreviewAccess=()=>{};
